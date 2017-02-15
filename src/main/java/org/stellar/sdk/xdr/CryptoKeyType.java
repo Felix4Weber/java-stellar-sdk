@@ -10,12 +10,16 @@ import java.io.IOException;
 
 //  enum CryptoKeyType
 //  {
-//      KEY_TYPE_ED25519 = 0
+//      KEY_TYPE_ED25519 = 0,
+//      KEY_TYPE_PRE_AUTH_TX = 1,
+//      KEY_TYPE_HASH_X = 2
 //  };
 
 //  ===========================================================================
 public enum CryptoKeyType  {
   KEY_TYPE_ED25519(0),
+  KEY_TYPE_PRE_AUTH_TX(1),
+  KEY_TYPE_HASH_X(2),
   ;
   private int mValue;
 
@@ -31,6 +35,8 @@ public enum CryptoKeyType  {
     int value = stream.readInt();
     switch (value) {
       case 0: return KEY_TYPE_ED25519;
+      case 1: return KEY_TYPE_PRE_AUTH_TX;
+      case 2: return KEY_TYPE_HASH_X;
       default:
         throw new RuntimeException("Unknown enum value: " + value);
     }
