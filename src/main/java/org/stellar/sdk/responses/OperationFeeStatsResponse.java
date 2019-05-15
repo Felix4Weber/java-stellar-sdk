@@ -2,6 +2,10 @@ package org.stellar.sdk.responses;
 
 import com.google.gson.annotations.SerializedName;
 
+/**
+ * @deprecated Will be removed in version 0.8.0, use {@link FeeStatsResponse}
+ */
+@Deprecated
 public class OperationFeeStatsResponse extends Response {
     @SerializedName("min_accepted_fee")
     private final Long min;
