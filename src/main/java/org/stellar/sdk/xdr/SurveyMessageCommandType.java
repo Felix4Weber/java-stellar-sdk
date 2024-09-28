@@ -13,12 +13,14 @@ import org.stellar.sdk.Base64Factory;
  * <pre>
  * enum SurveyMessageCommandType
  * {
- *     SURVEY_TOPOLOGY = 0
+ *     SURVEY_TOPOLOGY = 0,
+ *     TIME_SLICED_SURVEY_TOPOLOGY = 1
  * };
  * </pre>
  */
 public enum SurveyMessageCommandType implements XdrElement {
-  SURVEY_TOPOLOGY(0);
+  SURVEY_TOPOLOGY(0),
+  TIME_SLICED_SURVEY_TOPOLOGY(1);
 
   private final int value;
 
@@ -35,6 +37,8 @@ public enum SurveyMessageCommandType implements XdrElement {
     switch (value) {
       case 0:
         return SURVEY_TOPOLOGY;
+      case 1:
+        return TIME_SLICED_SURVEY_TOPOLOGY;
       default:
         throw new IllegalArgumentException("Unknown enum value: " + value);
     }
