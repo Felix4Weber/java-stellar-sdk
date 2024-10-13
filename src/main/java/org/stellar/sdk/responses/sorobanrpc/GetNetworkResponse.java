@@ -6,7 +6,7 @@ import lombok.Value;
 /**
  * Response for JSON-RPC method getNetwork.
  *
- * @see <a href="https://soroban.stellar.org/api/methods/getNetwork#returns"
+ * @see <a href="https://developers.stellar.org/docs/data/rpc/api-reference/methods/getNetwork"
  *     target="_blank">getNetwork documentation</a>
  */
 @AllArgsConstructor
