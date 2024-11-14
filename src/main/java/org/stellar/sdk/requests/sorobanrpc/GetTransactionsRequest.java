@@ -8,7 +8,7 @@ import lombok.Value;
  * Request for JSON-RPC method getTransactions.
  *
  * @see <a href="https://developers.stellar.org/docs/data/rpc/api-reference/methods/getTransactions"
- *     target="_blank">getEvents documentation</a>
+ *     target="_blank">getTransactions documentation</a>
  */
 @Value
 @Builder(toBuilder = true)
